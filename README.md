@@ -14,6 +14,8 @@ In der F-Droid-App: Einstellungen › Paketquellen › „+“ und diese Adresse
 https://mu198.github.io/fdroid/repo?fingerprint=93B1E69766A6460FD660DCAC3D593253944A7EA0AF8DEC511381A38C90BBFF45
 ```
 
+![QR-Code zum Hinzufügen](qr.png)
+
 Fingerprint: `93B1E69766A6460FD660DCAC3D593253944A7EA0AF8DEC511381A38C90BBFF45`
 
 Quellcode: https://github.com/mu198/kaminuhr und https://github.com/mu198/kaminuhr-launcher (MIT).
