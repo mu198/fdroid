@@ -14,7 +14,7 @@
       }
     },
     "address": "https://mu198.github.io/fdroid/repo",
-    "timestamp": 1797871834000,
+    "timestamp": 1797885708000,
     "categories": {
       "System": {
         "name": {
@@ -159,12 +159,12 @@
     },
     "de.mu1989.kaminuhr.launcher": {
       "metadata": {
-        "added": 1797871834000,
+        "added": 1797885708000,
         "categories": [
           "System"
         ],
         "issueTracker": "https://github.com/mu198/kaminuhr-launcher/issues",
-        "lastUpdated": 1797871834000,
+        "lastUpdated": 1797885708000,
         "license": "MIT",
         "sourceCode": "https://github.com/mu198/kaminuhr-launcher",
         "webSite": "https://github.com/mu198/kaminuhr-launcher",
@@ -181,16 +181,16 @@
         "preferredSigner": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
       },
       "versions": {
-        "87cfb10a18d0510561e964365aa4430d46ad761757ace3f5d2a03ccc34cf4c32": {
-          "added": 1797871834000,
+        "88c6bec36d537316cd215bc8f5763f815f8d53665cd62848a8a3dd0cac6fbde1": {
+          "added": 1797885708000,
           "file": {
-            "name": "/kaminuhr-launcher-1.0.3.apk",
-            "sha256": "87cfb10a18d0510561e964365aa4430d46ad761757ace3f5d2a03ccc34cf4c32",
-            "size": 156555
+            "name": "/kaminuhr-launcher-1.1.apk",
+            "sha256": "88c6bec36d537316cd215bc8f5763f815f8d53665cd62848a8a3dd0cac6fbde1",
+            "size": 177038
           },
           "manifest": {
-            "versionName": "1.0.3",
-            "versionCode": 13,
+            "versionName": "1.1",
+            "versionCode": 14,
             "usesSdk": {
               "minSdkVersion": 25,
               "targetSdkVersion": 36

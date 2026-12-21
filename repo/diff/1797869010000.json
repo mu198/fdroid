@@ -1,25 +1,25 @@
 {
   "repo": {
-    "timestamp": 1797871834000
+    "timestamp": 1797885708000
   },
   "packages": {
     "de.mu1989.kaminuhr.launcher": {
       "metadata": {
-        "added": 1797871834000,
-        "lastUpdated": 1797871834000
+        "added": 1797885708000,
+        "lastUpdated": 1797885708000
       },
       "versions": {
         "fbc65af23be826843d57eb9929f4e390ca9e02065adbe201f2184e2ea9a79b48": null,
-        "87cfb10a18d0510561e964365aa4430d46ad761757ace3f5d2a03ccc34cf4c32": {
-          "added": 1797871834000,
+        "88c6bec36d537316cd215bc8f5763f815f8d53665cd62848a8a3dd0cac6fbde1": {
+          "added": 1797885708000,
           "file": {
-            "name": "/kaminuhr-launcher-1.0.3.apk",
-            "sha256": "87cfb10a18d0510561e964365aa4430d46ad761757ace3f5d2a03ccc34cf4c32",
-            "size": 156555
+            "name": "/kaminuhr-launcher-1.1.apk",
+            "sha256": "88c6bec36d537316cd215bc8f5763f815f8d53665cd62848a8a3dd0cac6fbde1",
+            "size": 177038
           },
           "manifest": {
-            "versionName": "1.0.3",
-            "versionCode": 13,
+            "versionName": "1.1",
+            "versionCode": 14,
             "usesSdk": {
               "minSdkVersion": 25,
               "targetSdkVersion": 36
