@@ -14,8 +14,13 @@
       }
     },
     "address": "https://mu198.github.io/fdroid/repo",
-    "timestamp": 1797886430000,
+    "timestamp": 1797886513000,
     "categories": {
+      "Games": {
+        "name": {
+          "en-US": "Games"
+        }
+      },
       "Graphics": {
         "name": {
           "en-US": "Graphics"
@@ -222,6 +227,53 @@
                 "name": "android.permission.WAKE_LOCK"
               }
             ]
+          }
+        }
+      }
+    },
+    "de.mu1989.kaminuhr.paare": {
+      "metadata": {
+        "added": 1797886513000,
+        "categories": [
+          "Games"
+        ],
+        "issueTracker": "https://github.com/mu198/kaminuhr-paare/issues",
+        "lastUpdated": 1797886513000,
+        "license": "MIT",
+        "sourceCode": "https://github.com/mu198/kaminuhr-paare",
+        "webSite": "https://github.com/mu198/kaminuhr-paare",
+        "authorName": "mu1989",
+        "name": {
+          "en-US": "Kaminuhr Paare"
+        },
+        "summary": {
+          "en-US": "Ruhiges Bilderpaare-Spiel für Menschen mit Demenz"
+        },
+        "description": {
+          "en-US": "Bilderpaare mit großen Karten für Tablets und große Touchbildschirme: 2 bis 8 Paare, kein Zeitdruck, keine Punkte, keine Töne, keine Werbung. Sanfte Hilfe, leichtere Spielart mit offenen Karten, eigene Fotos aus einem Ordner. Keine Berechtigungen, kein Internet."
+        },
+        "preferredSigner": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+      },
+      "versions": {
+        "c929352d7b11b724d84ba6c119f91e0e2a4c276a7949b7a8dbce11c764f2a2a8": {
+          "added": 1797886513000,
+          "file": {
+            "name": "/kaminuhr-paare-0.1.apk",
+            "sha256": "c929352d7b11b724d84ba6c119f91e0e2a4c276a7949b7a8dbce11c764f2a2a8",
+            "size": 226210
+          },
+          "manifest": {
+            "versionName": "0.1",
+            "versionCode": 1,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+              ]
+            }
           }
         }
       }

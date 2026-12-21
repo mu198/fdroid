@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797886430000,
+    "timestamp": 1797886513000,
     "version": 20002,
     "name": "Kaminuhr",
     "icon": "icon.png",
@@ -62,6 +62,23 @@
       "added": 1797885708000,
       "packageName": "de.mu1989.kaminuhr.launcher",
       "lastUpdated": 1797885708000
+    },
+    {
+      "authorName": "mu1989",
+      "categories": [
+        "Games"
+      ],
+      "suggestedVersionCode": "2147483647",
+      "description": "Bilderpaare mit gro\u00dfen Karten f\u00fcr Tablets und gro\u00dfe Touchbildschirme: 2 bis 8 Paare, kein Zeitdruck, keine Punkte, keine T\u00f6ne, keine Werbung. Sanfte Hilfe, leichtere Spielart mit offenen Karten, eigene Fotos aus einem Ordner. Keine Berechtigungen, kein Internet.",
+      "issueTracker": "https://github.com/mu198/kaminuhr-paare/issues",
+      "license": "MIT",
+      "name": "Kaminuhr Paare",
+      "sourceCode": "https://github.com/mu198/kaminuhr-paare",
+      "summary": "Ruhiges Bilderpaare-Spiel f\u00fcr Menschen mit Demenz",
+      "webSite": "https://github.com/mu198/kaminuhr-paare",
+      "added": 1797886513000,
+      "packageName": "de.mu1989.kaminuhr.paare",
+      "lastUpdated": 1797886513000
     },
     {
       "authorName": "mu1989",
@@ -194,6 +211,22 @@
         ],
         "versionCode": 14,
         "versionName": "1.1"
+      }
+    ],
+    "de.mu1989.kaminuhr.paare": [
+      {
+        "added": 1797886513000,
+        "apkName": "kaminuhr-paare-0.1.apk",
+        "hash": "c929352d7b11b724d84ba6c119f91e0e2a4c276a7949b7a8dbce11c764f2a2a8",
+        "hashType": "sha256",
+        "minSdkVersion": 25,
+        "packageName": "de.mu1989.kaminuhr.paare",
+        "sig": "264a0dcb4f8decd77326d266a01f5487",
+        "signer": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0",
+        "size": 226210,
+        "targetSdkVersion": 36,
+        "versionCode": 1,
+        "versionName": "0.1"
       }
     ],
     "de.mu1989.malstube": [

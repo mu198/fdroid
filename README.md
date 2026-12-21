@@ -5,6 +5,7 @@
 - **Kaminuhr** (de.mu1989.kaminuhr)
 - **Kaminuhr Heim** (de.mu1989.kaminuhr.heim)
 - **Kaminuhr Launcher** (de.mu1989.kaminuhr.launcher)
+- **Kaminuhr Paare** (de.mu1989.kaminuhr.paare)
 - **Malstube** (de.mu1989.malstube)
 
 ## Hinzufügen
@@ -19,4 +20,4 @@ https://mu198.github.io/fdroid/repo?fingerprint=93B1E69766A6460FD660DCAC3D593253
 
 Fingerprint: `93B1E69766A6460FD660DCAC3D593253944A7EA0AF8DEC511381A38C90BBFF45`
 
-Quellcode: https://github.com/mu198/kaminuhr, https://github.com/mu198/kaminuhr-launcher und https://github.com/mu198/malstube (MIT).
+Quellcode: https://github.com/mu198/kaminuhr, https://github.com/mu198/kaminuhr-launcher, https://github.com/mu198/kaminuhr-paare und https://github.com/mu198/malstube (MIT).
