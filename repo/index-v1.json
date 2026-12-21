@@ -1,0 +1,183 @@
+{
+  "repo": {
+    "timestamp": 1797870081000,
+    "version": 20002,
+    "name": "Kaminuhr",
+    "icon": "icon.png",
+    "address": "https://mu198.github.io/fdroid/repo",
+    "description": "Kaminuhr, Kaminuhr Heim und Kaminuhr Launcher \u2013 ruhige Kamin-Uhr und Startbildschirm f\u00fcr Tablets, auch f\u00fcr Senioreneinrichtungen. Quellcode: https://github.com/mu198/kaminuhr und https://github.com/mu198/kaminuhr-launcher"
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [
+    {
+      "authorName": "mu1989",
+      "categories": [
+        "Time"
+      ],
+      "suggestedVersionCode": "2147483647",
+      "description": "Ein knisternder Kamin mit gro\u00dfer Uhr, Datum, Wetter und eingebautem Radio. L\u00e4uft als App, als Bildschirmschoner (Daydream) und als Live-Hintergrund.",
+      "issueTracker": "https://github.com/mu198/kaminuhr/issues",
+      "license": "MIT",
+      "name": "Kaminuhr",
+      "sourceCode": "https://github.com/mu198/kaminuhr",
+      "summary": "Kamin mit Uhr, Wetter und Radio als App, Bildschirmschoner und Live-Hintergrund",
+      "webSite": "https://github.com/mu198/kaminuhr",
+      "added": 1797869009000,
+      "packageName": "de.mu1989.kaminuhr",
+      "lastUpdated": 1797869009000
+    },
+    {
+      "authorName": "mu1989",
+      "categories": [
+        "Time"
+      ],
+      "suggestedVersionCode": "2147483647",
+      "description": "Die Kaminuhr in der ruhigen Ausgabe f\u00fcr Senioreneinrichtungen: Kamin, gro\u00dfe Uhr, Wetter und Radio, ohne Ablenkung.",
+      "issueTracker": "https://github.com/mu198/kaminuhr/issues",
+      "license": "MIT",
+      "name": "Kaminuhr Heim",
+      "sourceCode": "https://github.com/mu198/kaminuhr",
+      "summary": "Kaminuhr-Ausgabe f\u00fcr Senioreneinrichtungen",
+      "webSite": "https://github.com/mu198/kaminuhr",
+      "added": 1797869009000,
+      "packageName": "de.mu1989.kaminuhr.heim",
+      "lastUpdated": 1797869009000
+    },
+    {
+      "authorName": "mu1989",
+      "categories": [
+        "System"
+      ],
+      "suggestedVersionCode": "2147483647",
+      "description": "Startbildschirm (Launcher) f\u00fcr Tablets in Senioreneinrichtungen: oben der Kamin mit Uhr und Wetter, unten bis zu 4 gro\u00dfe Kacheln, zweite Seite f\u00fcr bis zu 12 weitere Apps. Einstellungen f\u00fcrs Personal hinter einer PIN (anfangs 1234). Neu installierte Apps erscheinen von selbst auf Seite 2.",
+      "issueTracker": "https://github.com/mu198/kaminuhr-launcher/issues",
+      "license": "MIT",
+      "name": "Kaminuhr Launcher",
+      "sourceCode": "https://github.com/mu198/kaminuhr-launcher",
+      "summary": "Ruhiger Startbildschirm mit Kamin f\u00fcr Senioreneinrichtungen",
+      "webSite": "https://github.com/mu198/kaminuhr-launcher",
+      "added": 1797870081000,
+      "packageName": "de.mu1989.kaminuhr.launcher",
+      "lastUpdated": 1797870081000
+    }
+  ],
+  "packages": {
+    "de.mu1989.kaminuhr": [
+      {
+        "added": 1797869009000,
+        "apkName": "kaminuhr-2.5.1.apk",
+        "hash": "260a72bf35469fb22c014b7877fc8df064fc125e6c152a7a59b145c1b275c624",
+        "hashType": "sha256",
+        "minSdkVersion": 25,
+        "packageName": "de.mu1989.kaminuhr",
+        "sig": "264a0dcb4f8decd77326d266a01f5487",
+        "signer": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0",
+        "size": 115596,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ]
+        ],
+        "versionCode": 44,
+        "versionName": "2.5.1"
+      }
+    ],
+    "de.mu1989.kaminuhr.heim": [
+      {
+        "added": 1797869009000,
+        "apkName": "kaminuhr-heim-2.5.1.apk",
+        "hash": "dd3e4b7369c9d7ad6f45f91b02108c55451af9f3f329e2f7022ad77abf6745a8",
+        "hashType": "sha256",
+        "minSdkVersion": 25,
+        "packageName": "de.mu1989.kaminuhr.heim",
+        "sig": "264a0dcb4f8decd77326d266a01f5487",
+        "signer": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0",
+        "size": 115597,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ]
+        ],
+        "versionCode": 44,
+        "versionName": "2.5.1"
+      }
+    ],
+    "de.mu1989.kaminuhr.launcher": [
+      {
+        "added": 1797870081000,
+        "apkName": "kaminuhr-launcher-1.0.apk",
+        "hash": "4e496d8d40f6c8b69fcca19d944a7c5ef2f21514cb699f78df138d68d47d6c12",
+        "hashType": "sha256",
+        "minSdkVersion": 25,
+        "packageName": "de.mu1989.kaminuhr.launcher",
+        "sig": "264a0dcb4f8decd77326d266a01f5487",
+        "signer": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0",
+        "size": 156556,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ]
+        ],
+        "versionCode": 10,
+        "versionName": "1.0"
+      }
+    ]
+  }
+}
