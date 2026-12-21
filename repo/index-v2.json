@@ -1,0 +1,225 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "Kaminuhr"
+    },
+    "description": {
+      "en-US": "Kaminuhr, Kaminuhr Heim und Kaminuhr Launcher – ruhige Kamin-Uhr und Startbildschirm für Tablets, auch für Senioreneinrichtungen. Quellcode: https://github.com/mu198/kaminuhr und https://github.com/mu198/kaminuhr-launcher"
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icon.png",
+        "sha256": "fe2f0d45bfd1e0caf81e403138300f3878be57ee87af361d29e751829ee20668",
+        "size": 715
+      }
+    },
+    "address": "https://mu198.github.io/fdroid/repo",
+    "timestamp": 1797869010000,
+    "categories": {
+      "System": {
+        "name": {
+          "en-US": "System"
+        }
+      },
+      "Time": {
+        "name": {
+          "en-US": "Time"
+        }
+      }
+    }
+  },
+  "packages": {
+    "de.mu1989.kaminuhr": {
+      "metadata": {
+        "added": 1797869009000,
+        "categories": [
+          "Time"
+        ],
+        "issueTracker": "https://github.com/mu198/kaminuhr/issues",
+        "lastUpdated": 1797869009000,
+        "license": "MIT",
+        "sourceCode": "https://github.com/mu198/kaminuhr",
+        "webSite": "https://github.com/mu198/kaminuhr",
+        "authorName": "mu1989",
+        "name": {
+          "en-US": "Kaminuhr"
+        },
+        "summary": {
+          "en-US": "Kamin mit Uhr, Wetter und Radio als App, Bildschirmschoner und Live-Hintergrund"
+        },
+        "description": {
+          "en-US": "Ein knisternder Kamin mit großer Uhr, Datum, Wetter und eingebautem Radio. Läuft als App, als Bildschirmschoner (Daydream) und als Live-Hintergrund."
+        },
+        "preferredSigner": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+      },
+      "versions": {
+        "260a72bf35469fb22c014b7877fc8df064fc125e6c152a7a59b145c1b275c624": {
+          "added": 1797869009000,
+          "file": {
+            "name": "/kaminuhr-2.5.1.apk",
+            "sha256": "260a72bf35469fb22c014b7877fc8df064fc125e6c152a7a59b145c1b275c624",
+            "size": 115596
+          },
+          "manifest": {
+            "versionName": "2.5.1",
+            "versionCode": 44,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "de.mu1989.kaminuhr.heim": {
+      "metadata": {
+        "added": 1797869009000,
+        "categories": [
+          "Time"
+        ],
+        "issueTracker": "https://github.com/mu198/kaminuhr/issues",
+        "lastUpdated": 1797869009000,
+        "license": "MIT",
+        "sourceCode": "https://github.com/mu198/kaminuhr",
+        "webSite": "https://github.com/mu198/kaminuhr",
+        "authorName": "mu1989",
+        "name": {
+          "en-US": "Kaminuhr Heim"
+        },
+        "summary": {
+          "en-US": "Kaminuhr-Ausgabe für Senioreneinrichtungen"
+        },
+        "description": {
+          "en-US": "Die Kaminuhr in der ruhigen Ausgabe für Senioreneinrichtungen: Kamin, große Uhr, Wetter und Radio, ohne Ablenkung."
+        },
+        "preferredSigner": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+      },
+      "versions": {
+        "dd3e4b7369c9d7ad6f45f91b02108c55451af9f3f329e2f7022ad77abf6745a8": {
+          "added": 1797869009000,
+          "file": {
+            "name": "/kaminuhr-heim-2.5.1.apk",
+            "sha256": "dd3e4b7369c9d7ad6f45f91b02108c55451af9f3f329e2f7022ad77abf6745a8",
+            "size": 115597
+          },
+          "manifest": {
+            "versionName": "2.5.1",
+            "versionCode": 44,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "de.mu1989.kaminuhr.launcher": {
+      "metadata": {
+        "added": 1797869010000,
+        "categories": [
+          "System"
+        ],
+        "issueTracker": "https://github.com/mu198/kaminuhr-launcher/issues",
+        "lastUpdated": 1797869010000,
+        "license": "MIT",
+        "sourceCode": "https://github.com/mu198/kaminuhr-launcher",
+        "webSite": "https://github.com/mu198/kaminuhr-launcher",
+        "authorName": "mu1989",
+        "name": {
+          "en-US": "Kaminuhr Launcher"
+        },
+        "summary": {
+          "en-US": "Ruhiger Startbildschirm mit Kamin für Senioreneinrichtungen"
+        },
+        "description": {
+          "en-US": "Startbildschirm (Launcher) für Tablets in Senioreneinrichtungen: oben der Kamin mit Uhr und Wetter, unten bis zu 4 große Kacheln, zweite Seite für bis zu 12 weitere Apps. Einstellungen fürs Personal hinter einer PIN (anfangs 1234). Neu installierte Apps erscheinen von selbst auf Seite 2."
+        },
+        "preferredSigner": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+      },
+      "versions": {
+        "fbc65af23be826843d57eb9929f4e390ca9e02065adbe201f2184e2ea9a79b48": {
+          "added": 1797869010000,
+          "file": {
+            "name": "/kaminuhr-launcher-0.9.apk",
+            "sha256": "fbc65af23be826843d57eb9929f4e390ca9e02065adbe201f2184e2ea9a79b48",
+            "size": 152460
+          },
+          "manifest": {
+            "versionName": "0.9",
+            "versionCode": 9,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
