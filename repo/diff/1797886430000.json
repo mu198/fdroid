@@ -1,15 +1,67 @@
 {
   "repo": {
-    "timestamp": 1797886513000,
+    "timestamp": 1797886702000,
     "categories": {
       "Games": {
         "name": {
           "en-US": "Games"
         }
+      },
+      "Multimedia": {
+        "name": {
+          "en-US": "Multimedia"
+        }
       }
     }
   },
   "packages": {
+    "de.mu1989.fernsehen": {
+      "metadata": {
+        "added": 1797886702000,
+        "categories": [
+          "Multimedia"
+        ],
+        "issueTracker": "https://github.com/mu198/kaminuhr-fernsehen/issues",
+        "lastUpdated": 1797886702000,
+        "license": "MIT",
+        "sourceCode": "https://github.com/mu198/kaminuhr-fernsehen",
+        "webSite": "https://github.com/mu198/kaminuhr-fernsehen",
+        "authorName": "mu1989",
+        "name": {
+          "en-US": "Fernsehen"
+        },
+        "summary": {
+          "en-US": "Große Senderkacheln für Senioren, öffnet die offiziellen Live-Seiten der Sender"
+        },
+        "description": {
+          "en-US": "Große Senderkacheln für Tablets und Touchbildschirme in Senioreneinrichtungen. Ein Tipp öffnet das offizielle Live-Angebot des Senders, in dessen App oder im Browser. Die App spielt selbst nichts ab und braucht keine Berechtigungen. Das Personal kann Sender ein- und ausblenden. Keine Verbindung zu ARD, ZDF, arte oder anderen Sendern."
+        },
+        "preferredSigner": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+      },
+      "versions": {
+        "6e1aff00e453cb8a24893669e28fe8d1673a08b70d654dfe2d52f5016c00dab5": {
+          "added": 1797886702000,
+          "file": {
+            "name": "/kaminuhr-fernsehen-0.1.apk",
+            "sha256": "6e1aff00e453cb8a24893669e28fe8d1673a08b70d654dfe2d52f5016c00dab5",
+            "size": 37564
+          },
+          "manifest": {
+            "versionName": "0.1",
+            "versionCode": 1,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+              ]
+            }
+          }
+        }
+      }
+    },
     "de.mu1989.kaminuhr.paare": {
       "metadata": {
         "added": 1797886513000,

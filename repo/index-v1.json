@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797886513000,
+    "timestamp": 1797886702000,
     "version": 20002,
     "name": "Kaminuhr",
     "icon": "icon.png",
@@ -12,6 +12,23 @@
     "uninstall": []
   },
   "apps": [
+    {
+      "authorName": "mu1989",
+      "categories": [
+        "Multimedia"
+      ],
+      "suggestedVersionCode": "2147483647",
+      "description": "Gro\u00dfe Senderkacheln f\u00fcr Tablets und Touchbildschirme in Senioreneinrichtungen. Ein Tipp \u00f6ffnet das offizielle Live-Angebot des Senders, in dessen App oder im Browser. Die App spielt selbst nichts ab und braucht keine Berechtigungen. Das Personal kann Sender ein- und ausblenden. Keine Verbindung zu ARD, ZDF, arte oder anderen Sendern.",
+      "issueTracker": "https://github.com/mu198/kaminuhr-fernsehen/issues",
+      "license": "MIT",
+      "name": "Fernsehen",
+      "sourceCode": "https://github.com/mu198/kaminuhr-fernsehen",
+      "summary": "Gro\u00dfe Senderkacheln f\u00fcr Senioren, \u00f6ffnet die offiziellen Live-Seiten der Sender",
+      "webSite": "https://github.com/mu198/kaminuhr-fernsehen",
+      "added": 1797886702000,
+      "packageName": "de.mu1989.fernsehen",
+      "lastUpdated": 1797886702000
+    },
     {
       "authorName": "mu1989",
       "categories": [
@@ -99,6 +116,22 @@
     }
   ],
   "packages": {
+    "de.mu1989.fernsehen": [
+      {
+        "added": 1797886702000,
+        "apkName": "kaminuhr-fernsehen-0.1.apk",
+        "hash": "6e1aff00e453cb8a24893669e28fe8d1673a08b70d654dfe2d52f5016c00dab5",
+        "hashType": "sha256",
+        "minSdkVersion": 25,
+        "packageName": "de.mu1989.fernsehen",
+        "sig": "264a0dcb4f8decd77326d266a01f5487",
+        "signer": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0",
+        "size": 37564,
+        "targetSdkVersion": 36,
+        "versionCode": 1,
+        "versionName": "0.1"
+      }
+    ],
     "de.mu1989.kaminuhr": [
       {
         "added": 1797869009000,
