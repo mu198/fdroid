@@ -14,8 +14,13 @@
       }
     },
     "address": "https://mu198.github.io/fdroid/repo",
-    "timestamp": 1797885708000,
+    "timestamp": 1797886430000,
     "categories": {
+      "Graphics": {
+        "name": {
+          "en-US": "Graphics"
+        }
+      },
       "System": {
         "name": {
           "en-US": "System"
@@ -217,6 +222,53 @@
                 "name": "android.permission.WAKE_LOCK"
               }
             ]
+          }
+        }
+      }
+    },
+    "de.mu1989.malstube": {
+      "metadata": {
+        "added": 1797886430000,
+        "categories": [
+          "Graphics"
+        ],
+        "issueTracker": "https://github.com/mu198/malstube/issues",
+        "lastUpdated": 1797886430000,
+        "license": "MIT",
+        "sourceCode": "https://github.com/mu198/malstube",
+        "webSite": "https://github.com/mu198/malstube",
+        "authorName": "mu1989",
+        "name": {
+          "en-US": "Malstube"
+        },
+        "summary": {
+          "en-US": "Malen, Ausmalen und Schreiben für Senioren"
+        },
+        "description": {
+          "en-US": "Malen, Ausmalen und Schreiben mit dem Finger, für Tablets und große Touchbildschirme in Senioreneinrichtungen: zwölf Farben, acht Ausmalbilder, Schreiben mit Finger oder großen Tasten, Wörter nachspuren. Bilder werden von selbst gespeichert, lassen sich weitermalen und drucken. Keine Werbung, kein Konto, kein Internet, keine Berechtigungen."
+        },
+        "preferredSigner": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+      },
+      "versions": {
+        "fe4479f8532981faf33d39f9ddb3f44dcee0182817bf3786cf154f0d36e4a385": {
+          "added": 1797886430000,
+          "file": {
+            "name": "/malstube-0.1.apk",
+            "sha256": "fe4479f8532981faf33d39f9ddb3f44dcee0182817bf3786cf154f0d36e4a385",
+            "size": 46001
+          },
+          "manifest": {
+            "versionName": "0.1",
+            "versionCode": 1,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+              ]
+            }
           }
         }
       }
