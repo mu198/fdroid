@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797945370000
+    "timestamp": 1797945993000
   },
   "packages": {
     "de.mu1989.fernsehen": {
@@ -35,21 +35,21 @@
     },
     "de.mu1989.kaminuhr.launcher": {
       "metadata": {
-        "added": 1797941604000,
-        "lastUpdated": 1797941604000
+        "added": 1797945993000,
+        "lastUpdated": 1797945993000
       },
       "versions": {
         "88c6bec36d537316cd215bc8f5763f815f8d53665cd62848a8a3dd0cac6fbde1": null,
-        "1d4d8a2f2444ab5d25797997b652d614e976de79c870dcaf9c88f45e92f0b1e2": {
-          "added": 1797941604000,
+        "64ad62e0f5e3b7d125724c62e2638bfe52d0e9eaa723fb277de73495eeb07078": {
+          "added": 1797945993000,
           "file": {
-            "name": "/kaminuhr-launcher-1.1.1.apk",
-            "sha256": "1d4d8a2f2444ab5d25797997b652d614e976de79c870dcaf9c88f45e92f0b1e2",
-            "size": 177038
+            "name": "/kaminuhr-launcher-1.2.apk",
+            "sha256": "64ad62e0f5e3b7d125724c62e2638bfe52d0e9eaa723fb277de73495eeb07078",
+            "size": 185229
           },
           "manifest": {
-            "versionName": "1.1.1",
-            "versionCode": 15,
+            "versionName": "1.2",
+            "versionCode": 16,
             "usesSdk": {
               "minSdkVersion": 25,
               "targetSdkVersion": 36
