@@ -1,25 +1,25 @@
 {
   "repo": {
-    "timestamp": 1797956978000
+    "timestamp": 1797957080000
   },
   "packages": {
     "de.mu1989.kaminuhr": {
       "metadata": {
-        "added": 1797956890000,
-        "lastUpdated": 1797956890000
+        "added": 1797957080000,
+        "lastUpdated": 1797957080000
       },
       "versions": {
         "b961b0e31f151ffd1848aed1fd73452f0d79fededcf72125c6977f7bbd6cece6": null,
-        "9d70c6b1e88c96bb779eca8524e9793cc1c6a454ac2408851848b3d36ebc3366": {
-          "added": 1797956890000,
+        "d6f1b99484fd20f60d9671e9a079e63b7a882db95ec262e7980fadfbb097a29d": {
+          "added": 1797957080000,
           "file": {
-            "name": "/kaminuhr-2.7.7.apk",
-            "sha256": "9d70c6b1e88c96bb779eca8524e9793cc1c6a454ac2408851848b3d36ebc3366",
-            "size": 127884
+            "name": "/kaminuhr-2.7.8.apk",
+            "sha256": "d6f1b99484fd20f60d9671e9a079e63b7a882db95ec262e7980fadfbb097a29d",
+            "size": 127883
           },
           "manifest": {
-            "versionName": "2.7.7",
-            "versionCode": 54,
+            "versionName": "2.7.8",
+            "versionCode": 55,
             "usesSdk": {
               "minSdkVersion": 25,
               "targetSdkVersion": 36
@@ -52,21 +52,21 @@
     },
     "de.mu1989.kaminuhr.heim": {
       "metadata": {
-        "added": 1797956891000,
-        "lastUpdated": 1797956891000
+        "added": 1797957080000,
+        "lastUpdated": 1797957080000
       },
       "versions": {
         "b4c2fc4d0cbdca07f9ad17529beb675e999c84a7e6a4b279ac91641040b186ad": null,
-        "6b1d292545d0a9d0c0e8e8d6a4aefff4c66f43d8928c171653de5c1f5446897b": {
-          "added": 1797956891000,
+        "8d1d2ea2dc4bae622e32bc12a994debf7952362ae53bec663ba87a8339e5bfdc": {
+          "added": 1797957080000,
           "file": {
-            "name": "/kaminuhr-heim-2.7.7.apk",
-            "sha256": "6b1d292545d0a9d0c0e8e8d6a4aefff4c66f43d8928c171653de5c1f5446897b",
-            "size": 127885
+            "name": "/kaminuhr-heim-2.7.8.apk",
+            "sha256": "8d1d2ea2dc4bae622e32bc12a994debf7952362ae53bec663ba87a8339e5bfdc",
+            "size": 127884
           },
           "manifest": {
-            "versionName": "2.7.7",
-            "versionCode": 54,
+            "versionName": "2.7.8",
+            "versionCode": 55,
             "usesSdk": {
               "minSdkVersion": 25,
               "targetSdkVersion": 36
