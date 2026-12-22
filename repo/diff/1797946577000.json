@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797946680000
+    "timestamp": 1797946754000
   },
   "packages": {
     "de.mu1989.kaminuhr": {
@@ -67,6 +67,53 @@
           "manifest": {
             "versionName": "2.6.1",
             "versionCode": 46,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "de.mu1989.kaminuhr.launcher": {
+      "metadata": {
+        "added": 1797946754000,
+        "lastUpdated": 1797946754000
+      },
+      "versions": {
+        "f2c94ae91ace828ad497a889f59d07bd66993d015f79f9053e88274b90703ab8": null,
+        "18ff7c973f2d75f461dda637dba69b17960cb31683011fd2a3f014ef1a72b700": {
+          "added": 1797946754000,
+          "file": {
+            "name": "/kaminuhr-launcher-1.2.3.apk",
+            "sha256": "18ff7c973f2d75f461dda637dba69b17960cb31683011fd2a3f014ef1a72b700",
+            "size": 185227
+          },
+          "manifest": {
+            "versionName": "1.2.3",
+            "versionCode": 19,
             "usesSdk": {
               "minSdkVersion": 25,
               "targetSdkVersion": 36
