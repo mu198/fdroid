@@ -1,8 +1,102 @@
 {
   "repo": {
-    "timestamp": 1797956808000
+    "timestamp": 1797956891000
   },
   "packages": {
+    "de.mu1989.kaminuhr": {
+      "metadata": {
+        "added": 1797956890000,
+        "lastUpdated": 1797956890000
+      },
+      "versions": {
+        "b0995abf590a411d1f233c17e464f4dc1b7e030ae51d64ed9f465c77ae4e92bc": null,
+        "9d70c6b1e88c96bb779eca8524e9793cc1c6a454ac2408851848b3d36ebc3366": {
+          "added": 1797956890000,
+          "file": {
+            "name": "/kaminuhr-2.7.7.apk",
+            "sha256": "9d70c6b1e88c96bb779eca8524e9793cc1c6a454ac2408851848b3d36ebc3366",
+            "size": 127884
+          },
+          "manifest": {
+            "versionName": "2.7.7",
+            "versionCode": 54,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "de.mu1989.kaminuhr.heim": {
+      "metadata": {
+        "added": 1797956891000,
+        "lastUpdated": 1797956891000
+      },
+      "versions": {
+        "ec0af2adc570470dcca4f3e1ed74cd4aeaceed9d6a90c92859a7e91767d2b1be": null,
+        "6b1d292545d0a9d0c0e8e8d6a4aefff4c66f43d8928c171653de5c1f5446897b": {
+          "added": 1797956891000,
+          "file": {
+            "name": "/kaminuhr-heim-2.7.7.apk",
+            "sha256": "6b1d292545d0a9d0c0e8e8d6a4aefff4c66f43d8928c171653de5c1f5446897b",
+            "size": 127885
+          },
+          "manifest": {
+            "versionName": "2.7.7",
+            "versionCode": 54,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              }
+            ]
+          }
+        }
+      }
+    },
     "de.mu1989.kaminuhr.launcher": {
       "metadata": {
         "added": 1797956808000,
