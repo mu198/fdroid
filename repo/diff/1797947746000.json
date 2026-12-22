@@ -1,0 +1,101 @@
+{
+  "repo": {
+    "timestamp": 1797947792000
+  },
+  "packages": {
+    "de.mu1989.kaminuhr": {
+      "metadata": {
+        "added": 1797947792000,
+        "lastUpdated": 1797947792000
+      },
+      "versions": {
+        "24ecfe0c2fbd7e5400e43bfdc1001b65834d698927ee52337e530cde0fd14a35": null,
+        "00dda052e53bfa36d80de822a6d5d1c3b30929453482861d76dffc3b3b391623": {
+          "added": 1797947792000,
+          "file": {
+            "name": "/kaminuhr-2.7.apk",
+            "sha256": "00dda052e53bfa36d80de822a6d5d1c3b30929453482861d76dffc3b3b391623",
+            "size": 123787
+          },
+          "manifest": {
+            "versionName": "2.7",
+            "versionCode": 47,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "de.mu1989.kaminuhr.heim": {
+      "metadata": {
+        "added": 1797947792000,
+        "lastUpdated": 1797947792000
+      },
+      "versions": {
+        "b8b86f99c36fbb9e26708a1a12dd88c9918d3193367c795abf1f73e1c6ec4b5a": null,
+        "d21208a77c77f7943100478e87220188bd9ec4f0ce6e40b5ad091cde5a0f02d8": {
+          "added": 1797947792000,
+          "file": {
+            "name": "/kaminuhr-heim-2.7.apk",
+            "sha256": "d21208a77c77f7943100478e87220188bd9ec4f0ce6e40b5ad091cde5a0f02d8",
+            "size": 123789
+          },
+          "manifest": {
+            "versionName": "2.7",
+            "versionCode": 47,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
