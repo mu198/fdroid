@@ -1,25 +1,25 @@
 {
   "repo": {
-    "timestamp": 1797954805000
+    "timestamp": 1797954918000
   },
   "packages": {
     "de.mu1989.kaminuhr": {
       "metadata": {
-        "added": 1797950881000,
-        "lastUpdated": 1797950881000
+        "added": 1797954918000,
+        "lastUpdated": 1797954918000
       },
       "versions": {
         "b30d73f31ad37e553ed557ad31b946a1a1fe36290726a4ddd5ae6e11450e9c85": null,
-        "2b93c0ab8ebcacb5ffb833d3b017f9ca071e6ec3ae24a3775ba7ddd643948a63": {
-          "added": 1797950881000,
+        "858020b3dcf4d32dcd51034d82bf22a4f0e4064a6141ce06d1bd85948659401f": {
+          "added": 1797954918000,
           "file": {
-            "name": "/kaminuhr-2.7.4.apk",
-            "sha256": "2b93c0ab8ebcacb5ffb833d3b017f9ca071e6ec3ae24a3775ba7ddd643948a63",
+            "name": "/kaminuhr-2.7.5.apk",
+            "sha256": "858020b3dcf4d32dcd51034d82bf22a4f0e4064a6141ce06d1bd85948659401f",
             "size": 127883
           },
           "manifest": {
-            "versionName": "2.7.4",
-            "versionCode": 51,
+            "versionName": "2.7.5",
+            "versionCode": 52,
             "usesSdk": {
               "minSdkVersion": 25,
               "targetSdkVersion": 36
@@ -52,21 +52,21 @@
     },
     "de.mu1989.kaminuhr.heim": {
       "metadata": {
-        "added": 1797950882000,
-        "lastUpdated": 1797950882000
+        "added": 1797954918000,
+        "lastUpdated": 1797954918000
       },
       "versions": {
         "3b46b742c06d222197aa3b44328ef2c1de72efd437c9a015186435b44375f9dc": null,
-        "458af62637f9e67f0d4a065ccf125e8f5bdb649e3b5e3e23ea1447a8b6e849b8": {
-          "added": 1797950882000,
+        "dbe3f74c5d3fd257ac7a652d662337abd4ffb82c4103228877ff96556d1eb6f1": {
+          "added": 1797954918000,
           "file": {
-            "name": "/kaminuhr-heim-2.7.4.apk",
-            "sha256": "458af62637f9e67f0d4a065ccf125e8f5bdb649e3b5e3e23ea1447a8b6e849b8",
-            "size": 127884
+            "name": "/kaminuhr-heim-2.7.5.apk",
+            "sha256": "dbe3f74c5d3fd257ac7a652d662337abd4ffb82c4103228877ff96556d1eb6f1",
+            "size": 127885
           },
           "manifest": {
-            "versionName": "2.7.4",
-            "versionCode": 51,
+            "versionName": "2.7.5",
+            "versionCode": 52,
             "usesSdk": {
               "minSdkVersion": 25,
               "targetSdkVersion": 36
