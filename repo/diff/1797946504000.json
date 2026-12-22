@@ -1,25 +1,25 @@
 {
   "repo": {
-    "timestamp": 1797948039000
+    "timestamp": 1797948296000
   },
   "packages": {
     "de.mu1989.kaminuhr": {
       "metadata": {
-        "added": 1797947792000,
-        "lastUpdated": 1797947792000
+        "added": 1797948296000,
+        "lastUpdated": 1797948296000
       },
       "versions": {
         "172424f0ed32ed8f6b42a906e7403ef0190f04c39d884ea569d177f7cc715e81": null,
-        "00dda052e53bfa36d80de822a6d5d1c3b30929453482861d76dffc3b3b391623": {
-          "added": 1797947792000,
+        "b30d73f31ad37e553ed557ad31b946a1a1fe36290726a4ddd5ae6e11450e9c85": {
+          "added": 1797948296000,
           "file": {
-            "name": "/kaminuhr-2.7.apk",
-            "sha256": "00dda052e53bfa36d80de822a6d5d1c3b30929453482861d76dffc3b3b391623",
-            "size": 123787
+            "name": "/kaminuhr-2.7.2.apk",
+            "sha256": "b30d73f31ad37e553ed557ad31b946a1a1fe36290726a4ddd5ae6e11450e9c85",
+            "size": 123788
           },
           "manifest": {
-            "versionName": "2.7",
-            "versionCode": 47,
+            "versionName": "2.7.2",
+            "versionCode": 49,
             "usesSdk": {
               "minSdkVersion": 25,
               "targetSdkVersion": 36
@@ -52,21 +52,21 @@
     },
     "de.mu1989.kaminuhr.heim": {
       "metadata": {
-        "added": 1797947792000,
-        "lastUpdated": 1797947792000
+        "added": 1797948296000,
+        "lastUpdated": 1797948296000
       },
       "versions": {
         "cd13afb9178e8e37596d0eb81b4dba4222ce252e1400f5dab87ed5a941f1c4d3": null,
-        "d21208a77c77f7943100478e87220188bd9ec4f0ce6e40b5ad091cde5a0f02d8": {
-          "added": 1797947792000,
+        "3b46b742c06d222197aa3b44328ef2c1de72efd437c9a015186435b44375f9dc": {
+          "added": 1797948296000,
           "file": {
-            "name": "/kaminuhr-heim-2.7.apk",
-            "sha256": "d21208a77c77f7943100478e87220188bd9ec4f0ce6e40b5ad091cde5a0f02d8",
+            "name": "/kaminuhr-heim-2.7.2.apk",
+            "sha256": "3b46b742c06d222197aa3b44328ef2c1de72efd437c9a015186435b44375f9dc",
             "size": 123789
           },
           "manifest": {
-            "versionName": "2.7",
-            "versionCode": 47,
+            "versionName": "2.7.2",
+            "versionCode": 49,
             "usesSdk": {
               "minSdkVersion": 25,
               "targetSdkVersion": 36
