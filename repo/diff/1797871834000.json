@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797945993000,
+    "timestamp": 1797946123000,
     "categories": {
       "Games": {
         "name": {
@@ -63,6 +63,100 @@
                 "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
               ]
             }
+          }
+        }
+      }
+    },
+    "de.mu1989.kaminuhr": {
+      "metadata": {
+        "added": 1797946123000,
+        "lastUpdated": 1797946123000
+      },
+      "versions": {
+        "260a72bf35469fb22c014b7877fc8df064fc125e6c152a7a59b145c1b275c624": null,
+        "172424f0ed32ed8f6b42a906e7403ef0190f04c39d884ea569d177f7cc715e81": {
+          "added": 1797946123000,
+          "file": {
+            "name": "/kaminuhr-2.6.apk",
+            "sha256": "172424f0ed32ed8f6b42a906e7403ef0190f04c39d884ea569d177f7cc715e81",
+            "size": 119693
+          },
+          "manifest": {
+            "versionName": "2.6",
+            "versionCode": 45,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "de.mu1989.kaminuhr.heim": {
+      "metadata": {
+        "added": 1797946123000,
+        "lastUpdated": 1797946123000
+      },
+      "versions": {
+        "dd3e4b7369c9d7ad6f45f91b02108c55451af9f3f329e2f7022ad77abf6745a8": null,
+        "cd13afb9178e8e37596d0eb81b4dba4222ce252e1400f5dab87ed5a941f1c4d3": {
+          "added": 1797946123000,
+          "file": {
+            "name": "/kaminuhr-heim-2.6.apk",
+            "sha256": "cd13afb9178e8e37596d0eb81b4dba4222ce252e1400f5dab87ed5a941f1c4d3",
+            "size": 119694
+          },
+          "manifest": {
+            "versionName": "2.6",
+            "versionCode": 45,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              }
+            ]
           }
         }
       }
