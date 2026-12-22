@@ -14,7 +14,7 @@
       }
     },
     "address": "https://mu198.github.io/fdroid/repo",
-    "timestamp": 1797946577000,
+    "timestamp": 1797946680000,
     "categories": {
       "Games": {
         "name": {
@@ -93,12 +93,12 @@
     },
     "de.mu1989.kaminuhr": {
       "metadata": {
-        "added": 1797946123000,
+        "added": 1797946680000,
         "categories": [
           "Time"
         ],
         "issueTracker": "https://github.com/mu198/kaminuhr/issues",
-        "lastUpdated": 1797946123000,
+        "lastUpdated": 1797946680000,
         "license": "MIT",
         "sourceCode": "https://github.com/mu198/kaminuhr",
         "webSite": "https://github.com/mu198/kaminuhr",
@@ -115,16 +115,16 @@
         "preferredSigner": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
       },
       "versions": {
-        "172424f0ed32ed8f6b42a906e7403ef0190f04c39d884ea569d177f7cc715e81": {
-          "added": 1797946123000,
+        "24ecfe0c2fbd7e5400e43bfdc1001b65834d698927ee52337e530cde0fd14a35": {
+          "added": 1797946680000,
           "file": {
-            "name": "/kaminuhr-2.6.apk",
-            "sha256": "172424f0ed32ed8f6b42a906e7403ef0190f04c39d884ea569d177f7cc715e81",
-            "size": 119693
+            "name": "/kaminuhr-2.6.1.apk",
+            "sha256": "24ecfe0c2fbd7e5400e43bfdc1001b65834d698927ee52337e530cde0fd14a35",
+            "size": 119692
           },
           "manifest": {
-            "versionName": "2.6",
-            "versionCode": 45,
+            "versionName": "2.6.1",
+            "versionCode": 46,
             "usesSdk": {
               "minSdkVersion": 25,
               "targetSdkVersion": 36
@@ -157,12 +157,12 @@
     },
     "de.mu1989.kaminuhr.heim": {
       "metadata": {
-        "added": 1797946123000,
+        "added": 1797946680000,
         "categories": [
           "Time"
         ],
         "issueTracker": "https://github.com/mu198/kaminuhr/issues",
-        "lastUpdated": 1797946123000,
+        "lastUpdated": 1797946680000,
         "license": "MIT",
         "sourceCode": "https://github.com/mu198/kaminuhr",
         "webSite": "https://github.com/mu198/kaminuhr",
@@ -179,16 +179,16 @@
         "preferredSigner": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
       },
       "versions": {
-        "cd13afb9178e8e37596d0eb81b4dba4222ce252e1400f5dab87ed5a941f1c4d3": {
-          "added": 1797946123000,
+        "b8b86f99c36fbb9e26708a1a12dd88c9918d3193367c795abf1f73e1c6ec4b5a": {
+          "added": 1797946680000,
           "file": {
-            "name": "/kaminuhr-heim-2.6.apk",
-            "sha256": "cd13afb9178e8e37596d0eb81b4dba4222ce252e1400f5dab87ed5a941f1c4d3",
-            "size": 119694
+            "name": "/kaminuhr-heim-2.6.1.apk",
+            "sha256": "b8b86f99c36fbb9e26708a1a12dd88c9918d3193367c795abf1f73e1c6ec4b5a",
+            "size": 119693
           },
           "manifest": {
-            "versionName": "2.6",
-            "versionCode": 45,
+            "versionName": "2.6.1",
+            "versionCode": 46,
             "usesSdk": {
               "minSdkVersion": 25,
               "targetSdkVersion": 36
