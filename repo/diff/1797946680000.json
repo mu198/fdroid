@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797949355000
+    "timestamp": 1797950844000
   },
   "packages": {
     "de.mu1989.kaminuhr": {
@@ -140,6 +140,36 @@
                 "name": "android.permission.WAKE_LOCK"
               }
             ]
+          }
+        }
+      }
+    },
+    "de.mu1989.kaminuhr.paare": {
+      "metadata": {
+        "added": 1797950844000,
+        "lastUpdated": 1797950844000
+      },
+      "versions": {
+        "c929352d7b11b724d84ba6c119f91e0e2a4c276a7949b7a8dbce11c764f2a2a8": null,
+        "c6f57344b7949447b8ae5f1bde756c6b086259c2c52d6ab144228200a06b22c4": {
+          "added": 1797950844000,
+          "file": {
+            "name": "/kaminuhr-paare-0.2.apk",
+            "sha256": "c6f57344b7949447b8ae5f1bde756c6b086259c2c52d6ab144228200a06b22c4",
+            "size": 226213
+          },
+          "manifest": {
+            "versionName": "0.2",
+            "versionCode": 2,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+              ]
+            }
           }
         }
       }
