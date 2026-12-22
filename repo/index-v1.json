@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797954918000,
+    "timestamp": 1797956107000,
     "version": 20002,
     "name": "Kaminuhr",
     "icon": "icon.png",
@@ -76,9 +76,9 @@
       "sourceCode": "https://github.com/mu198/kaminuhr-launcher",
       "summary": "Ruhiger Startbildschirm mit Kamin f\u00fcr Senioreneinrichtungen",
       "webSite": "https://github.com/mu198/kaminuhr-launcher",
-      "added": 1797954805000,
+      "added": 1797956107000,
       "packageName": "de.mu1989.kaminuhr.launcher",
-      "lastUpdated": 1797954805000
+      "lastUpdated": 1797956107000
     },
     {
       "authorName": "mu1989",
@@ -210,15 +210,15 @@
     ],
     "de.mu1989.kaminuhr.launcher": [
       {
-        "added": 1797954805000,
-        "apkName": "kaminuhr-launcher-1.3.4.apk",
-        "hash": "4becaed456b26204e122dcc0696b2c0753f2b8b750293d89b5d7a637f398e764",
+        "added": 1797956107000,
+        "apkName": "kaminuhr-launcher-1.3.5.apk",
+        "hash": "42f780acff80e30e0c5af756e59c16172e6308c3911b6fd6d60e1935626d3be3",
         "hashType": "sha256",
         "minSdkVersion": 25,
         "packageName": "de.mu1989.kaminuhr.launcher",
         "sig": "264a0dcb4f8decd77326d266a01f5487",
         "signer": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0",
-        "size": 189323,
+        "size": 193421,
         "targetSdkVersion": 36,
         "uses-permission": [
           [
@@ -242,8 +242,8 @@
             null
           ]
         ],
-        "versionCode": 24,
-        "versionName": "1.3.4"
+        "versionCode": 25,
+        "versionName": "1.3.5"
       }
     ],
     "de.mu1989.kaminuhr.paare": [
