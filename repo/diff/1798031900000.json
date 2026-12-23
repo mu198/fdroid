@@ -1,0 +1,54 @@
+{
+  "repo": {
+    "timestamp": 1798037831000
+  },
+  "packages": {
+    "de.mu1989.kaminuhr.suchspiel": {
+      "metadata": {
+        "added": 1798037831000,
+        "categories": [
+          "Games"
+        ],
+        "issueTracker": "https://github.com/mu198/kaminuhr-spiele/issues",
+        "lastUpdated": 1798037831000,
+        "license": "MIT",
+        "sourceCode": "https://github.com/mu198/kaminuhr-spiele",
+        "webSite": "https://github.com/mu198/kaminuhr-spiele",
+        "authorName": "mu1989",
+        "name": {
+          "en-US": "Was ist anders?"
+        },
+        "summary": {
+          "en-US": "Ruhiges Suchspiel im Stil der Kaminuhr"
+        },
+        "description": {
+          "en-US": "Auf einem Bild etwas finden, das nicht passt, oder zwei Bilder vergleichen. Sechs Bilder, 1 bis 3 versteckte Dinge, keine Uhr, keine Punkte, kein „Falsch“. Wird eine Weile nichts gefunden, leuchtet die Stelle sanft auf. Keine Berechtigungen, kein Internet."
+        },
+        "preferredSigner": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+      },
+      "versions": {
+        "98229edfb7d00cb8327f5eb260b3dbec96efcbb97e03b6dee10defbd52a06b23": {
+          "added": 1798037831000,
+          "file": {
+            "name": "/kaminuhr-suchspiel-0.1.apk",
+            "sha256": "98229edfb7d00cb8327f5eb260b3dbec96efcbb97e03b6dee10defbd52a06b23",
+            "size": 74744
+          },
+          "manifest": {
+            "versionName": "0.1",
+            "versionCode": 1,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

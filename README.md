@@ -6,6 +6,7 @@
 - **Kaminuhr Heim** (de.mu1989.kaminuhr.heim)
 - **Kaminuhr Launcher** (de.mu1989.kaminuhr.launcher)
 - **Kaminuhr Paare** (de.mu1989.kaminuhr.paare)
+- **Was ist anders?** (de.mu1989.kaminuhr.suchspiel)
 - **Kaminuhr Puzzle** (de.mu1989.kaminuhr.puzzle)
 - **Malstube** (de.mu1989.malstube)
 - **Fernsehen** (de.mu1989.fernsehen)

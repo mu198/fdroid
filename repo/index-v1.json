@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1798031900000,
+    "timestamp": 1798037831000,
     "version": 20002,
     "name": "Kaminuhr",
     "icon": "icon.png",
@@ -130,6 +130,23 @@
       "added": 1797886430000,
       "packageName": "de.mu1989.malstube",
       "lastUpdated": 1797886430000
+    },
+    {
+      "authorName": "mu1989",
+      "categories": [
+        "Games"
+      ],
+      "suggestedVersionCode": "2147483647",
+      "description": "Auf einem Bild etwas finden, das nicht passt, oder zwei Bilder vergleichen. Sechs Bilder, 1 bis 3 versteckte Dinge, keine Uhr, keine Punkte, kein \u201eFalsch\u201c. Wird eine Weile nichts gefunden, leuchtet die Stelle sanft auf. Keine Berechtigungen, kein Internet.",
+      "issueTracker": "https://github.com/mu198/kaminuhr-spiele/issues",
+      "license": "MIT",
+      "name": "Was ist anders?",
+      "sourceCode": "https://github.com/mu198/kaminuhr-spiele",
+      "summary": "Ruhiges Suchspiel im Stil der Kaminuhr",
+      "webSite": "https://github.com/mu198/kaminuhr-spiele",
+      "added": 1798037831000,
+      "packageName": "de.mu1989.kaminuhr.suchspiel",
+      "lastUpdated": 1798037831000
     }
   ],
   "packages": {
@@ -290,6 +307,22 @@
         "sig": "264a0dcb4f8decd77326d266a01f5487",
         "signer": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0",
         "size": 58290,
+        "targetSdkVersion": 36,
+        "versionCode": 1,
+        "versionName": "0.1"
+      }
+    ],
+    "de.mu1989.kaminuhr.suchspiel": [
+      {
+        "added": 1798037831000,
+        "apkName": "kaminuhr-suchspiel-0.1.apk",
+        "hash": "98229edfb7d00cb8327f5eb260b3dbec96efcbb97e03b6dee10defbd52a06b23",
+        "hashType": "sha256",
+        "minSdkVersion": 25,
+        "packageName": "de.mu1989.kaminuhr.suchspiel",
+        "sig": "264a0dcb4f8decd77326d266a01f5487",
+        "signer": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0",
+        "size": 74744,
         "targetSdkVersion": 36,
         "versionCode": 1,
         "versionName": "0.1"
