@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1798031129000,
+    "timestamp": 1798031226000,
     "version": 20002,
     "name": "Kaminuhr",
     "icon": "icon.png",
@@ -42,9 +42,9 @@
       "sourceCode": "https://github.com/mu198/kaminuhr",
       "summary": "Kamin mit Uhr, Wetter und Radio als App, Bildschirmschoner und Live-Hintergrund",
       "webSite": "https://github.com/mu198/kaminuhr",
-      "added": 1797957080000,
+      "added": 1798031226000,
       "packageName": "de.mu1989.kaminuhr",
-      "lastUpdated": 1797957080000
+      "lastUpdated": 1798031226000
     },
     {
       "authorName": "mu1989",
@@ -59,9 +59,9 @@
       "sourceCode": "https://github.com/mu198/kaminuhr",
       "summary": "Kaminuhr-Ausgabe f\u00fcr Senioreneinrichtungen",
       "webSite": "https://github.com/mu198/kaminuhr",
-      "added": 1797957080000,
+      "added": 1798031226000,
       "packageName": "de.mu1989.kaminuhr.heim",
-      "lastUpdated": 1797957080000
+      "lastUpdated": 1798031226000
     },
     {
       "authorName": "mu1989",
@@ -134,9 +134,9 @@
     ],
     "de.mu1989.kaminuhr": [
       {
-        "added": 1797957080000,
-        "apkName": "kaminuhr-2.7.8.apk",
-        "hash": "d6f1b99484fd20f60d9671e9a079e63b7a882db95ec262e7980fadfbb097a29d",
+        "added": 1798031226000,
+        "apkName": "kaminuhr-2.7.9.apk",
+        "hash": "a037684a40fa1cc6643cc00d8fdc0b305029523fb420414b162de5c415034454",
         "hashType": "sha256",
         "minSdkVersion": 25,
         "packageName": "de.mu1989.kaminuhr",
@@ -166,15 +166,15 @@
             null
           ]
         ],
-        "versionCode": 55,
-        "versionName": "2.7.8"
+        "versionCode": 56,
+        "versionName": "2.7.9"
       }
     ],
     "de.mu1989.kaminuhr.heim": [
       {
-        "added": 1797957080000,
-        "apkName": "kaminuhr-heim-2.7.8.apk",
-        "hash": "8d1d2ea2dc4bae622e32bc12a994debf7952362ae53bec663ba87a8339e5bfdc",
+        "added": 1798031226000,
+        "apkName": "kaminuhr-heim-2.7.9.apk",
+        "hash": "1e35b994eccf6f2b5def77d8fd5ba022581d081091bd0766a118089fac985892",
         "hashType": "sha256",
         "minSdkVersion": 25,
         "packageName": "de.mu1989.kaminuhr.heim",
@@ -204,8 +204,8 @@
             null
           ]
         ],
-        "versionCode": 55,
-        "versionName": "2.7.8"
+        "versionCode": 56,
+        "versionName": "2.7.9"
       }
     ],
     "de.mu1989.kaminuhr.launcher": [
