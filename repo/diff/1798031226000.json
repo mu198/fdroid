@@ -1,0 +1,54 @@
+{
+  "repo": {
+    "timestamp": 1798031900000
+  },
+  "packages": {
+    "de.mu1989.kaminuhr.puzzle": {
+      "metadata": {
+        "added": 1798031900000,
+        "categories": [
+          "Games"
+        ],
+        "issueTracker": "https://github.com/mu198/kaminuhr-spiele/issues",
+        "lastUpdated": 1798031900000,
+        "license": "MIT",
+        "sourceCode": "https://github.com/mu198/kaminuhr-spiele",
+        "webSite": "https://github.com/mu198/kaminuhr-spiele",
+        "authorName": "mu1989",
+        "name": {
+          "en-US": "Kaminuhr Puzzle"
+        },
+        "summary": {
+          "en-US": "Ruhiges Puzzle mit großen Teilen für Senioren"
+        },
+        "description": {
+          "en-US": "Ruhiges Puzzle mit 2 bis 20 großen Teilen für Tablets und große Touchbildschirme, gedacht für Seniorenheime: keine Uhr, keine Punkte, kein „Falsch“. Sechs gezeichnete Bilder oder eigene Fotos aus einem Ordner, sanfte Hilfe nach einer Weile. Keine Berechtigungen, kein Internet."
+        },
+        "preferredSigner": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+      },
+      "versions": {
+        "2d4d625d284e7768921f674845e73dccf61059e29c5353f119f0d4bd8c71028f": {
+          "added": 1798031900000,
+          "file": {
+            "name": "/kaminuhr-puzzle-0.1.apk",
+            "sha256": "2d4d625d284e7768921f674845e73dccf61059e29c5353f119f0d4bd8c71028f",
+            "size": 58290
+          },
+          "manifest": {
+            "versionName": "0.1",
+            "versionCode": 1,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
