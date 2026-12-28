@@ -1,0 +1,54 @@
+{
+  "repo": {
+    "timestamp": 1798453729000
+  },
+  "packages": {
+    "de.mu1989.kaminuhr.launcher": {
+      "metadata": {
+        "added": 1798453729000,
+        "lastUpdated": 1798453729000
+      },
+      "versions": {
+        "0e32ae67c1753b5925c14a33c1c4ff2d1f99df0e4d0f45c1219e2f805df9659e": null,
+        "73a3a1248c5fd33bc94323cfa6245e42caa85052fcf30205cd83df3e3bc55210": {
+          "added": 1798453729000,
+          "file": {
+            "name": "/kaminuhr-launcher-1.5.0.apk",
+            "sha256": "73a3a1248c5fd33bc94323cfa6245e42caa85052fcf30205cd83df3e3bc55210",
+            "size": 197515
+          },
+          "manifest": {
+            "versionName": "1.5.0",
+            "versionCode": 32,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
