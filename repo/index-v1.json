@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1798453729000,
+    "timestamp": 1798547698000,
     "version": 20002,
     "name": "Kaminuhr",
     "icon": "icon.png",
@@ -12,6 +12,23 @@
     "uninstall": []
   },
   "apps": [
+    {
+      "authorName": "mu1989",
+      "categories": [
+        "Games"
+      ],
+      "suggestedVersionCode": "2147483647",
+      "description": "48 Aktivit\u00e4ten mit Schritt-f\u00fcr-Schritt-Anleitung f\u00fcr Ged\u00e4chtnis, Gespr\u00e4ch, Bewegung, Musik, Basteln und Spiele, dazu 152 Karten zum Vorlesen. Merken, filtern, drucken oder als PDF speichern. Kein Internet, keine Werbung, keine Berechtigungen.",
+      "issueTracker": "https://github.com/mu198/aktivstube/issues",
+      "license": "MIT",
+      "name": "Aktivstube",
+      "sourceCode": "https://github.com/mu198/aktivstube",
+      "summary": "Aktivierungsideen f\u00fcr Senioren",
+      "webSite": "https://github.com/mu198/aktivstube",
+      "added": 1798547698000,
+      "packageName": "de.mu1989.aktivstube",
+      "lastUpdated": 1798547698000
+    },
     {
       "authorName": "mu1989",
       "categories": [
@@ -150,6 +167,22 @@
     }
   ],
   "packages": {
+    "de.mu1989.aktivstube": [
+      {
+        "added": 1798547698000,
+        "apkName": "aktivstube-0.1.apk",
+        "hash": "079ac6a40c93b503a0bca898021aa536b81b0f14ea2755d9aa0da4e092ce6162",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "packageName": "de.mu1989.aktivstube",
+        "sig": "264a0dcb4f8decd77326d266a01f5487",
+        "signer": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0",
+        "size": 41966,
+        "targetSdkVersion": 36,
+        "versionCode": 1,
+        "versionName": "0.1"
+      }
+    ],
     "de.mu1989.fernsehen": [
       {
         "added": 1797945370000,

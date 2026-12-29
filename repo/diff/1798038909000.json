@@ -1,8 +1,55 @@
 {
   "repo": {
-    "timestamp": 1798453729000
+    "timestamp": 1798547698000
   },
   "packages": {
+    "de.mu1989.aktivstube": {
+      "metadata": {
+        "added": 1798547698000,
+        "categories": [
+          "Games"
+        ],
+        "issueTracker": "https://github.com/mu198/aktivstube/issues",
+        "lastUpdated": 1798547698000,
+        "license": "MIT",
+        "sourceCode": "https://github.com/mu198/aktivstube",
+        "webSite": "https://github.com/mu198/aktivstube",
+        "authorName": "mu1989",
+        "name": {
+          "en-US": "Aktivstube"
+        },
+        "summary": {
+          "en-US": "Aktivierungsideen für Senioren"
+        },
+        "description": {
+          "en-US": "48 Aktivitäten mit Schritt-für-Schritt-Anleitung für Gedächtnis, Gespräch, Bewegung, Musik, Basteln und Spiele, dazu 152 Karten zum Vorlesen. Merken, filtern, drucken oder als PDF speichern. Kein Internet, keine Werbung, keine Berechtigungen."
+        },
+        "preferredSigner": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+      },
+      "versions": {
+        "079ac6a40c93b503a0bca898021aa536b81b0f14ea2755d9aa0da4e092ce6162": {
+          "added": 1798547698000,
+          "file": {
+            "name": "/aktivstube-0.1.apk",
+            "sha256": "079ac6a40c93b503a0bca898021aa536b81b0f14ea2755d9aa0da4e092ce6162",
+            "size": 41966
+          },
+          "manifest": {
+            "versionName": "0.1",
+            "versionCode": 1,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+              ]
+            }
+          }
+        }
+      }
+    },
     "de.mu1989.kaminuhr.launcher": {
       "metadata": {
         "added": 1798453729000,
