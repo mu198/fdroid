@@ -1,8 +1,38 @@
 {
   "repo": {
-    "timestamp": 1798547783000
+    "timestamp": 1798618571000
   },
   "packages": {
-    "de.mu1989.aktivstube": null
+    "de.mu1989.aktivstube": null,
+    "de.mu1989.kaminuhr.puzzle": {
+      "metadata": {
+        "added": 1798618571000,
+        "lastUpdated": 1798618571000
+      },
+      "versions": {
+        "2d4d625d284e7768921f674845e73dccf61059e29c5353f119f0d4bd8c71028f": null,
+        "56691e61e56f23cc81828e75ae53d2080a0a112cdc07c390157f73061d0b35a5": {
+          "added": 1798618571000,
+          "file": {
+            "name": "/kaminuhr-puzzle-0.2.apk",
+            "sha256": "56691e61e56f23cc81828e75ae53d2080a0a112cdc07c390157f73061d0b35a5",
+            "size": 58291
+          },
+          "manifest": {
+            "versionName": "0.2",
+            "versionCode": 2,
+            "usesSdk": {
+              "minSdkVersion": 25,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0"
+              ]
+            }
+          }
+        }
+      }
+    }
   }
 }

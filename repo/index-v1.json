@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1798547783000,
+    "timestamp": 1798618571000,
     "version": 20002,
     "name": "Kaminuhr",
     "icon": "icon.png",
@@ -110,9 +110,9 @@
       "sourceCode": "https://github.com/mu198/kaminuhr-spiele",
       "summary": "Ruhiges Puzzle mit gro\u00dfen Teilen f\u00fcr Senioren",
       "webSite": "https://github.com/mu198/kaminuhr-spiele",
-      "added": 1798031900000,
+      "added": 1798618571000,
       "packageName": "de.mu1989.kaminuhr.puzzle",
-      "lastUpdated": 1798031900000
+      "lastUpdated": 1798618571000
     },
     {
       "authorName": "mu1989",
@@ -298,18 +298,18 @@
     ],
     "de.mu1989.kaminuhr.puzzle": [
       {
-        "added": 1798031900000,
-        "apkName": "kaminuhr-puzzle-0.1.apk",
-        "hash": "2d4d625d284e7768921f674845e73dccf61059e29c5353f119f0d4bd8c71028f",
+        "added": 1798618571000,
+        "apkName": "kaminuhr-puzzle-0.2.apk",
+        "hash": "56691e61e56f23cc81828e75ae53d2080a0a112cdc07c390157f73061d0b35a5",
         "hashType": "sha256",
         "minSdkVersion": 25,
         "packageName": "de.mu1989.kaminuhr.puzzle",
         "sig": "264a0dcb4f8decd77326d266a01f5487",
         "signer": "6b44a81d306633277bba6e9fa6a2f6fbe852a0839da16eff5da2e0d818b0ffe0",
-        "size": 58290,
+        "size": 58291,
         "targetSdkVersion": 36,
-        "versionCode": 1,
-        "versionName": "0.1"
+        "versionCode": 2,
+        "versionName": "0.2"
       }
     ],
     "de.mu1989.kaminuhr.suchspiel": [
